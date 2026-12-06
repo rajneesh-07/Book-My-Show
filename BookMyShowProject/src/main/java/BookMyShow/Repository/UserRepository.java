@@ -1,6 +1,6 @@
 package BookMyShow.Repository;
 
-import org.apache.catalina.User;
+import BookMyShow.Models.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
